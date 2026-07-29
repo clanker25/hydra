@@ -1,0 +1,7 @@
+npmName: "@ory/hydra-client"
+npmVersion: 1.0.0
+# typescriptThreePlus: true
+#npmRepository: https://github.com/ory/sdk.git
+supportsES6: false
+ensureUniqueParams: true
+modelPropertyNaming: original
