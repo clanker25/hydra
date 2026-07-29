@@ -1,0 +1,6 @@
+disallowAdditionalPropertiesIfNotPresent: true
+packageName: client
+generateInterfaces: false
+isGoSubmodule: false
+structPrefix: true
+enumClassPrefix: true
